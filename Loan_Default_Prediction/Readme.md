@@ -1,14 +1,20 @@
-Dataset Used : Lending club loan dataset
+Dataset Used : Lending Club Loan Dataset
+
 Type : Supervised Learning
-Problem : Binary classification
-Labels : 
-    0 --> No default/fully paid(no risk)
-    1 --> Default (risk)
 
-#Loading and Understanding dataset
---> dataset consists of 13,47,681 rows and 15 columns
---> we got mean as 0.19 as it is a binary classification problem
---> here mean decides the proporation of the dataset
-80% of dataset have not default(0) [no risk] as label and 20% of datset has  default(1) [risk]
+Problem : Binary Classification
+
+Labels :
+0 --> No default / Fully paid (No Risk)
+1 --> Default (Risk)
 
 
+# Loading and Understanding Dataset
+
+--> Dataset consists of 13,47,681 rows and 15 columns
+
+--> We got mean as 0.19. As it is a binary classification problem, the mean represents the proportion of the dataset belonging to class 1.
+
+--> 80% of the dataset has not defaulted (0) [No Risk]
+
+--> 20% of the dataset has defaulted (1) [Risk]
